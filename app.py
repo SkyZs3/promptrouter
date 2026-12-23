@@ -17,7 +17,7 @@ import pandas as pd
 import seaborn as sns
 import streamlit as st
 
-st.set_page_config(page_title="PromptRouter", page_icon=None)
+st.set_page_config(page_title="PromptRouter - Gökay Mutlu", page_icon=None)
 
 # ---------------------------------------------------------------
 # 1) AYARLAR: yapay zekâlar, hesap türleri ve kategoriler
@@ -611,6 +611,7 @@ if st.sidebar.button("Limitleri sıfırla"):
 RENK, HARITA_RENGI = grafik_temasi()
 
 st.title("PromptRouter")
+st.markdown("**Gökay Mutlu**")
 st.caption("Sorunu yaz, elindeki yapay zekâlar arasından en uygununu önereyim.")
 
 soru = st.text_area("Sorun nedir?", height=150, placeholder="Örn: Bu integrali nasıl çözerim?", key="soru_metni")
